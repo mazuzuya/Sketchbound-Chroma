@@ -1,0 +1,8 @@
+{
+  "playerSpeed": {"type":"number","value":2.2,"min":1,"max":4,"step":0.1,"name":"Kecepatan Bristle","description":"Kecepatan berjalan di pulau.","group":"def:player"},
+  "brushReach": {"type":"number","value":3.6,"min":2.8,"max":4,"step":0.1,"name":"Jangkauan kuas","description":"Jarak sapuan dalam langkah dunia.","group":"def:player"},
+  "animationSpeed": {"type":"number","value":1,"min":0.5,"max":1.5,"step":0.05,"name":"Tempo animasi","description":"Kecepatan putar pose Bristle dan penghuni.","group":"def:player"},
+  "effectStrength": {"type":"number","value":1,"min":0.2,"max":1.5,"step":0.1,"name":"Kilau warna","description":"Ukuran efek di titik sapuan.","group":"def:effects"},
+  "soundVolume": {"type":"number","value":0.45,"min":0,"max":1,"step":0.05,"name":"Volume","description":"Kerasnya umpan balik bunyi.","group":"sound"},
+  "reducedMotion": {"type":"boolean","value":false,"name":"Gerak ringan","description":"Mengurangi dekorasi bergerak dan guncangan.","group":"quick"}
+}

@@ -1,0 +1,848 @@
+{
+ "1–1": {
+  "src": "assets/pages/page_1_1.webp",
+  "group": "lamp",
+  "colors": [
+   "ba5e24",
+   "fbc93e",
+   "f4c175"
+  ],
+  "share": [
+   0.2484,
+   0.0625,
+   0.1019
+  ]
+ },
+ "1–2": {
+  "src": "assets/pages/page_1_2.webp",
+  "group": "oven",
+  "colors": [
+   "d3662f",
+   "bf8c6f",
+   "cb5930"
+  ],
+  "share": [
+   0.1963,
+   0.1185,
+   0.139
+  ]
+ },
+ "1–3": {
+  "src": "assets/pages/page_1_3.webp",
+  "group": "mill",
+  "colors": [
+   "da9c39",
+   "865426",
+   "d58d3b"
+  ],
+  "share": [
+   0.2203,
+   0.1318,
+   0.093
+  ]
+ },
+ "1–4": {
+  "src": "assets/pages/page_1_4.webp",
+  "group": "mill",
+  "colors": [
+   "da9c39",
+   "875526",
+   "85a028",
+   "f5e1be",
+   "f8839b"
+  ],
+  "share": [
+   0.2203,
+   0.129,
+   0.047,
+   0.028,
+   0.0261
+  ]
+ },
+ "1–5": {
+  "src": "assets/pages/page_1_5.webp",
+  "group": "sun",
+  "colors": [
+   "f9ab25",
+   "fbd188",
+   "f9d6a4",
+   "c97026"
+  ],
+  "share": [
+   0.2728,
+   0.0695,
+   0.0508,
+   0.034
+  ]
+ },
+ "2–1": {
+  "src": "assets/pages/page_2_1.webp",
+  "group": "vine",
+  "colors": [
+   "93a832",
+   "85a028",
+   "f5e1be",
+   "f8839c"
+  ],
+  "share": [
+   0.1826,
+   0.0563,
+   0.0335,
+   0.031
+  ]
+ },
+ "2–2": {
+  "src": "assets/pages/page_2_2.webp",
+  "group": "vine",
+  "colors": [
+   "b4be38",
+   "5b7529",
+   "7f6b66"
+  ],
+  "share": [
+   0.1154,
+   0.0692,
+   0.1304
+  ]
+ },
+ "2–3": {
+  "src": "assets/pages/page_2_3.webp",
+  "group": "vine",
+  "colors": [
+   "93a732",
+   "8ab31e",
+   "fbd1bc",
+   "f88896"
+  ],
+  "share": [
+   0.1841,
+   0.0728,
+   0.0393,
+   0.0285
+  ]
+ },
+ "2–4": {
+  "src": "assets/pages/page_2_4.webp",
+  "group": "vine",
+  "colors": [
+   "93a732",
+   "b19e97",
+   "fae9d3",
+   "df8348"
+  ],
+  "share": [
+   0.1846,
+   0.0538,
+   0.0307,
+   0.0083
+  ]
+ },
+ "2–5": {
+  "src": "assets/pages/page_2_5.webp",
+  "group": "tree",
+  "colors": [
+   "628f29",
+   "cbd521",
+   "a35b30",
+   "7f6b66"
+  ],
+  "share": [
+   0.1629,
+   0.0664,
+   0.0869,
+   0.1089
+  ]
+ },
+ "3–1": {
+  "src": "assets/pages/page_3_1.webp",
+  "group": "sail",
+  "colors": [
+   "f7e0c3",
+   "e99628",
+   "f8d4ac",
+   "7b98c8"
+  ],
+  "share": [
+   0.1229,
+   0.0972,
+   0.0811,
+   0.0123
+  ]
+ },
+ "3–2": {
+  "src": "assets/pages/page_3_2.webp",
+  "group": "balloon",
+  "colors": [
+   "a644a2",
+   "f5d2a7",
+   "e59b29",
+   "d68533"
+  ],
+  "share": [
+   0.139,
+   0.0908,
+   0.0904,
+   0.0879
+  ]
+ },
+ "3–3": {
+  "src": "assets/pages/page_3_3.webp",
+  "group": "balloon",
+  "colors": [
+   "a644a2",
+   "f5d2a7",
+   "e59b29",
+   "f1cdab",
+   "ef7f26"
+  ],
+  "share": [
+   0.139,
+   0.0908,
+   0.0904,
+   0.0863,
+   0.0132
+  ]
+ },
+ "3–4": {
+  "src": "assets/pages/page_3_4.webp",
+  "group": "balloon",
+  "colors": [
+   "a644a2",
+   "f5d2a7",
+   "e59b29",
+   "d4a782",
+   "b76f28"
+  ],
+  "share": [
+   0.139,
+   0.0908,
+   0.0904,
+   0.0807,
+   0.0531
+  ]
+ },
+ "3–5": {
+  "src": "assets/pages/page_3_5.webp",
+  "group": "ship",
+  "colors": [
+   "f7e0c3",
+   "e99628",
+   "edd0ab",
+   "d8922e",
+   "5a83b8"
+  ],
+  "share": [
+   0.1229,
+   0.0972,
+   0.0423,
+   0.0181,
+   0.0117
+  ]
+ },
+ "4–1": {
+  "src": "assets/pages/page_4_1.webp",
+  "group": "spring",
+  "colors": [
+   "ee7616",
+   "f9cd8c",
+   "c3522c",
+   "fbb570"
+  ],
+  "share": [
+   0.2721,
+   0.0669,
+   0.1148,
+   0.0242
+  ]
+ },
+ "4–2": {
+  "src": "assets/pages/page_4_2.webp",
+  "group": "spring",
+  "colors": [
+   "ee7616",
+   "f9cd8c",
+   "a9542c",
+   "f9b429",
+   "d76806"
+  ],
+  "share": [
+   0.2754,
+   0.067,
+   0.038,
+   0.0254,
+   0.0116
+  ]
+ },
+ "4–3": {
+  "src": "assets/pages/page_4_3.webp",
+  "group": "spring",
+  "colors": [
+   "ee7616",
+   "f9cd8c",
+   "c08b6e",
+   "e67533",
+   "994229"
+  ],
+  "share": [
+   0.2754,
+   0.067,
+   0.0478,
+   0.0428,
+   0.0233
+  ]
+ },
+ "4–4": {
+  "src": "assets/pages/page_4_4.webp",
+  "group": "spring",
+  "colors": [
+   "ee7616",
+   "f9cd8c",
+   "eaaf57",
+   "92512d"
+  ],
+  "share": [
+   0.2754,
+   0.067,
+   0.0676,
+   0.0254
+  ]
+ },
+ "4–5": {
+  "src": "assets/pages/page_4_5.webp",
+  "group": "kiln",
+  "colors": [
+   "d2652f",
+   "c28e70",
+   "9b7169",
+   "d27f5c"
+  ],
+  "share": [
+   0.1979,
+   0.1391,
+   0.037,
+   0.0089
+  ]
+ },
+ "5–1": {
+  "src": "assets/pages/page_5_1.webp",
+  "group": "oven",
+  "colors": [
+   "d2652f",
+   "c28e70",
+   "bbddf4",
+   "82c1ea"
+  ],
+  "share": [
+   0.1979,
+   0.1265,
+   0.0776,
+   0.0538
+  ]
+ },
+ "5–2": {
+  "src": "assets/pages/page_5_2.webp",
+  "group": "pillow",
+  "colors": [
+   "f2707a",
+   "f4e3d5",
+   "555783",
+   "f4952e"
+  ],
+  "share": [
+   0.2649,
+   0.0642,
+   0.0504,
+   0.0087
+  ]
+ },
+ "5–3": {
+  "src": "assets/pages/page_5_3.webp",
+  "group": "pillow",
+  "colors": [
+   "f2707a",
+   "f4dfc2",
+   "bdbabe"
+  ],
+  "share": [
+   0.2649,
+   0.0579,
+   0.0454
+  ]
+ },
+ "5–4": {
+  "src": "assets/pages/page_5_4.webp",
+  "group": "pillow",
+  "colors": [
+   "f2707a",
+   "95cad3",
+   "f2c153"
+  ],
+  "share": [
+   0.2649,
+   0.1089,
+   0.0391
+  ]
+ },
+ "5–5": {
+  "src": "assets/pages/page_5_5.webp",
+  "group": "pillow",
+  "colors": [
+   "f2707a",
+   "fcf2ec",
+   "c0cbeb"
+  ],
+  "share": [
+   0.2649,
+   0.0432,
+   0.0338
+  ]
+ },
+ "6–1": {
+  "src": "assets/pages/page_6_1.webp",
+  "group": "scale",
+  "colors": [
+   "b26a31",
+   "efb551",
+   "ef8627",
+   "a94c25"
+  ],
+  "share": [
+   0.1928,
+   0.0636,
+   0.08,
+   0.0622
+  ]
+ },
+ "6–2": {
+  "src": "assets/pages/page_6_2.webp",
+  "group": "scale",
+  "colors": [
+   "b16731",
+   "efb551",
+   "e17711",
+   "8a4835"
+  ],
+  "share": [
+   0.2091,
+   0.0636,
+   0.0392,
+   0.0447
+  ]
+ },
+ "6–3": {
+  "src": "assets/pages/page_6_3.webp",
+  "group": "press",
+  "colors": [
+   "de7f26",
+   "7c473b",
+   "d78322",
+   "b137a3",
+   "a0665a"
+  ],
+  "share": [
+   0.1356,
+   0.0884,
+   0.0616,
+   0.039,
+   0.0161
+  ]
+ },
+ "6–4": {
+  "src": "assets/pages/page_6_4.webp",
+  "group": "press",
+  "colors": [
+   "de7f26",
+   "7c473b",
+   "d89a38",
+   "875527"
+  ],
+  "share": [
+   0.1356,
+   0.0884,
+   0.0811,
+   0.0373
+  ]
+ },
+ "6–5": {
+  "src": "assets/pages/page_6_5.webp",
+  "group": "press",
+  "colors": [
+   "de7f26",
+   "7c473b",
+   "f9e6c8",
+   "d4954b",
+   "a256a4"
+  ],
+  "share": [
+   0.1356,
+   0.0884,
+   0.0211,
+   0.0239,
+   0.0176
+  ]
+ },
+ "7–1": {
+  "src": "assets/pages/page_7_1.webp",
+  "group": "lamp",
+  "colors": [
+   "fab528",
+   "c96611",
+   "9b4b2b",
+   "452e68",
+   "e2bc9e"
+  ],
+  "share": [
+   0.1073,
+   0.0969,
+   0.0945,
+   0.1168,
+   0.031
+  ]
+ },
+ "7–2": {
+  "src": "assets/pages/page_7_2.webp",
+  "group": "lamp",
+  "colors": [
+   "fab528",
+   "c76610",
+   "97492b",
+   "d1873a",
+   "914a2e"
+  ],
+  "share": [
+   0.108,
+   0.102,
+   0.108,
+   0.0794,
+   0.0162
+  ]
+ },
+ "7–3": {
+  "src": "assets/pages/page_7_3.webp",
+  "group": "lift",
+  "colors": [
+   "d77a33",
+   "ad5399",
+   "f9e7c9",
+   "d6974b",
+   "9e54a2"
+  ],
+  "share": [
+   0.273,
+   0.0489,
+   0.025,
+   0.0284,
+   0.0218
+  ]
+ },
+ "7–4": {
+  "src": "assets/pages/page_7_4.webp",
+  "group": "spring",
+  "colors": [
+   "ee7616",
+   "f9cd8c",
+   "717f9f",
+   "df9736",
+   "d2b797"
+  ],
+  "share": [
+   0.2754,
+   0.067,
+   0.0498,
+   0.0102,
+   0.0055
+  ]
+ },
+ "7–5": {
+  "src": "assets/pages/page_7_5.webp",
+  "group": "moon",
+  "colors": [
+   "f9e2bb",
+   "de9f36",
+   "412d67",
+   "c69497"
+  ],
+  "share": [
+   0.1546,
+   0.1095,
+   0.0842,
+   0.0396
+  ]
+ },
+ "8–1": {
+  "src": "assets/pages/page_8_1.webp",
+  "group": "well",
+  "colors": [
+   "dfbc9b",
+   "c26d30",
+   "f7b356",
+   "8ab31d",
+   "fbd1bc",
+   "f88896"
+  ],
+  "share": [
+   0.1783,
+   0.1369,
+   0.0685,
+   0.0729,
+   0.0393,
+   0.0285
+  ]
+ },
+ "8–2": {
+  "src": "assets/pages/page_8_2.webp",
+  "group": "vine",
+  "colors": [
+   "b4be38",
+   "5b7529",
+   "15d1e3",
+   "faf0de"
+  ],
+  "share": [
+   0.1154,
+   0.0692,
+   0.0501,
+   0.0059
+  ]
+ },
+ "8–3": {
+  "src": "assets/pages/page_8_3.webp",
+  "group": "tap",
+  "colors": [
+   "c4732a",
+   "fcda88",
+   "faf0e4",
+   "40a7bc",
+   "9fe4e8"
+  ],
+  "share": [
+   0.2316,
+   0.0243,
+   0.0554,
+   0.0442,
+   0.0243
+  ]
+ },
+ "8–4": {
+  "src": "assets/pages/page_8_4.webp",
+  "group": "spring",
+  "colors": [
+   "f37b0a",
+   "f8c077",
+   "c35827",
+   "87b31e",
+   "f998a0",
+   "fbd6ba"
+  ],
+  "share": [
+   0.1687,
+   0.1,
+   0.0738,
+   0.0591,
+   0.0337,
+   0.0249
+  ]
+ },
+ "8–5": {
+  "src": "assets/pages/page_8_5.webp",
+  "group": "tap",
+  "colors": [
+   "c6742a",
+   "fad99a",
+   "e99e5e",
+   "a9653e"
+  ],
+  "share": [
+   0.2425,
+   0.035,
+   0.0523,
+   0.0246
+  ]
+ },
+ "9–1": {
+  "src": "assets/pages/page_9_1.webp",
+  "group": "throne",
+  "colors": [
+   "f5ab37",
+   "edccae",
+   "8f4b2d",
+   "c37221",
+   "f8c63b"
+  ],
+  "share": [
+   0.1873,
+   0.1099,
+   0.0568,
+   0.0801,
+   0.0371
+  ]
+ },
+ "9–2": {
+  "src": "assets/pages/page_9_2.webp",
+  "group": "throne",
+  "colors": [
+   "f4a937",
+   "edccae",
+   "8c492b",
+   "c87d3a",
+   "f0ad27",
+   "59645b"
+  ],
+  "share": [
+   0.199,
+   0.1188,
+   0.0679,
+   0.0478,
+   0.0491,
+   0.0229
+  ]
+ },
+ "9–3": {
+  "src": "assets/pages/page_9_3.webp",
+  "group": "plant",
+  "colors": [
+   "d6bccc",
+   "c4743e",
+   "a4ba20",
+   "e7992f",
+   "ebd0b7",
+   "969532"
+  ],
+  "share": [
+   0.1643,
+   0.1645,
+   0.0515,
+   0.0738,
+   0.0563,
+   0.033
+  ]
+ },
+ "9–4": {
+  "src": "assets/pages/page_9_4.webp",
+  "group": "pillow",
+  "colors": [
+   "f2707a",
+   "c3743e",
+   "d6bcca",
+   "a2b920"
+  ],
+  "share": [
+   0.2649,
+   0.0425,
+   0.0405,
+   0.0124
+  ]
+ },
+ "9–5": {
+  "src": "assets/pages/page_9_5.webp",
+  "group": "face",
+  "colors": [
+   "d3c4de",
+   "dd993c",
+   "c87d3a",
+   "f0ad27",
+   "59645b"
+  ],
+  "share": [
+   0.1477,
+   0.1529,
+   0.0477,
+   0.049,
+   0.0229
+  ]
+ },
+ "10–1": {
+  "src": "assets/pages/page_10_1.webp",
+  "group": "vine",
+  "colors": [
+   "b5bf38",
+   "5a7328",
+   "eccda8",
+   "f7ba38",
+   "93c01d"
+  ],
+  "share": [
+   0.114,
+   0.0667,
+   0.1002,
+   0.0486,
+   0.0199
+  ]
+ },
+ "10–2": {
+  "src": "assets/pages/page_10_2.webp",
+  "group": "moon",
+  "colors": [
+   "f8e1c3",
+   "c18673",
+   "f6b63f",
+   "f8deb1",
+   "da9222"
+  ],
+  "share": [
+   0.1662,
+   0.0884,
+   0.1239,
+   0.0677,
+   0.0279
+  ]
+ },
+ "10–3": {
+  "src": "assets/pages/page_10_3.webp",
+  "group": "sun",
+  "colors": [
+   "f4d8b0",
+   "fbc331",
+   "c15807",
+   "fab424",
+   "facb80",
+   "db711a"
+  ],
+  "share": [
+   0.2347,
+   0.1045,
+   0.0661,
+   0.0693,
+   0.0302,
+   0.0165
+  ]
+ },
+ "10–4": {
+  "src": "assets/pages/page_10_4.webp",
+  "group": "leaf",
+  "colors": [
+   "eccda8",
+   "f8bd39",
+   "92c01d",
+   "e89e5e",
+   "a9653e"
+  ],
+  "share": [
+   0.2555,
+   0.1131,
+   0.0493,
+   0.0438,
+   0.0204
+  ]
+ },
+ "10–5": {
+  "src": "assets/pages/page_10_5.webp",
+  "group": "leaf",
+  "colors": [
+   "eccda8",
+   "f8bd39",
+   "92c01d",
+   "ac9993",
+   "eedac6",
+   "de8047"
+  ],
+  "share": [
+   0.2555,
+   0.1131,
+   0.0493,
+   0.0361,
+   0.0347,
+   0.0069
+  ]
+ }
+}

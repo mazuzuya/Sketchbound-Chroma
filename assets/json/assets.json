@@ -1,0 +1,1002 @@
+{
+ "ISLAND_GARDEN_COLOR": {
+  "src": "assets/images/island_garden_color-transparent.webp",
+  "kind": "image",
+  "label": "Garden — living island"
+ },
+ "BRISTLE_BASE": {
+  "src": "assets/images/bristle_base-transparent.webp",
+  "kind": "image",
+  "label": "Bristle — Classic master"
+ },
+ "BG_GARDEN": {
+  "src": "assets/images/bg_garden.webp",
+  "kind": "image",
+  "label": "Sketch Garden — portrait valley"
+ },
+ "PROP_BRIDGE_COLOR": {
+  "src": "assets/images/prop_bridge_color-transparent.webp",
+  "kind": "image",
+  "label": "Bridge — restored"
+ },
+ "PROP_CHEST": {
+  "src": "assets/images/prop_chest-transparent.webp",
+  "kind": "image",
+  "label": "Chest — golden garden"
+ },
+ "ISLAND_GARDEN_SKETCH": {
+  "src": "assets/images/island_garden_sketch-transparent.webp",
+  "kind": "image",
+  "label": "Garden — sketch island"
+ },
+ "BRISTLE_IDLE": {
+  "src": "assets/images/bristle_idle-transparent.webp",
+  "kind": "image",
+  "label": "Bristle — idle · 10 frames"
+ },
+ "BRISTLE_SPILL": {
+  "src": "assets/images/bristle_spill-transparent.webp",
+  "kind": "image",
+  "label": "Bristle — spill · 10 frames"
+ },
+ "BRISTLE_SKILL": {
+  "src": "assets/images/bristle_skill-transparent.webp",
+  "kind": "image",
+  "label": "Bristle — skill · 10 frames"
+ },
+ "BRISTLE_FALL": {
+  "src": "assets/images/bristle_fall-transparent.webp",
+  "kind": "image",
+  "label": "Bristle — fall · 10 frames"
+ },
+ "BRISTLE_CLIMB": {
+  "src": "assets/images/bristle_climb-transparent.webp",
+  "kind": "image",
+  "label": "Bristle — climb · 10 frames"
+ },
+ "BRISTLE_JUMP": {
+  "src": "assets/images/bristle_jump-transparent.webp",
+  "kind": "image",
+  "label": "Bristle — jump · 10 frames"
+ },
+ "BRISTLE_ENTER": {
+  "src": "assets/images/bristle_enter-transparent.webp",
+  "kind": "image",
+  "label": "Bristle — enter painting · 10 frames"
+ },
+ "BRISTLE_RUN": {
+  "src": "assets/images/bristle_run-transparent.webp",
+  "kind": "image",
+  "label": "Bristle — run · 10 frames"
+ },
+ "BRISTLE_POUR": {
+  "src": "assets/images/bristle_pour-transparent.webp",
+  "kind": "image",
+  "label": "Bristle — pour · 10 frames"
+ },
+ "BRISTLE_LAND": {
+  "src": "assets/images/bristle_land-transparent.webp",
+  "kind": "image",
+  "label": "Bristle — landing · 10 frames"
+ },
+ "BRISTLE_DEFEAT": {
+  "src": "assets/images/bristle_defeat-transparent.webp",
+  "kind": "image",
+  "label": "Bristle — defeat · 10 frames"
+ },
+ "BRISTLE_SWIM": {
+  "src": "assets/images/bristle_swim-transparent.webp",
+  "kind": "image",
+  "label": "Bristle — swim · 10 frames"
+ },
+ "BRISTLE_UNDO": {
+  "src": "assets/images/bristle_undo-transparent.webp",
+  "kind": "image",
+  "label": "Bristle — Tarik Balik · 10 frames"
+ },
+ "BRISTLE_WIN": {
+  "src": "assets/images/bristle_win-transparent.webp",
+  "kind": "image",
+  "label": "Bristle — victory · 10 frames"
+ },
+ "BRISTLE_INSPECT": {
+  "src": "assets/images/bristle_inspect-transparent.webp",
+  "kind": "image",
+  "label": "Bristle — inspect · 10 frames"
+ },
+ "BRISTLE_CARRY": {
+  "src": "assets/images/bristle_carry-transparent.webp",
+  "kind": "image",
+  "label": "Bristle — carry · 10 frames"
+ },
+ "BRISTLE_EXIT": {
+  "src": "assets/images/bristle_exit-transparent.webp",
+  "kind": "image",
+  "label": "Bristle — exit painting · 10 frames"
+ },
+ "BRISTLE_ATTACK": {
+  "src": "assets/images/bristle_attack-transparent.webp",
+  "kind": "image",
+  "label": "Bristle — attack · 10 frames"
+ },
+ "BRISTLE_PAINT": {
+  "src": "assets/images/bristle_paint-transparent.webp",
+  "kind": "image",
+  "label": "Bristle — paint · 10 frames"
+ },
+ "BRISTLE_HIT": {
+  "src": "assets/images/bristle_hit-transparent.webp",
+  "kind": "image",
+  "label": "Bristle — hit · 10 frames"
+ },
+ "ISLAND_CANYON_COLOR": {
+  "src": "assets/images/island_canyon_color-transparent.webp",
+  "kind": "image",
+  "label": "Canyon — colored island"
+ },
+ "PROP_BUCKET": {
+  "src": "assets/images/prop_bucket-transparent.webp",
+  "kind": "image",
+  "label": "Ember dunia"
+ },
+ "PROP_CASTLE": {
+  "src": "assets/images/prop_castle-transparent.webp",
+  "kind": "image",
+  "label": "Menara mini sketsa"
+ },
+ "PROP_GATE": {
+  "src": "assets/images/prop_gate-transparent.webp",
+  "kind": "image",
+  "label": "Gerbang ngarai"
+ },
+ "PROP_VINE": {
+  "src": "assets/images/prop_vine-transparent.webp",
+  "kind": "image",
+  "label": "Sulur hidup"
+ },
+ "PROP_BALLOON": {
+  "src": "assets/images/prop_balloon-transparent.webp",
+  "kind": "image",
+  "label": "Balon ungu"
+ },
+ "PROP_TREE": {
+  "src": "assets/images/prop_tree-transparent.webp",
+  "kind": "image",
+  "label": "Pohon taman"
+ },
+ "ISLAND_CANYON_SKETCH": {
+  "src": "assets/images/island_canyon_sketch-transparent.webp",
+  "kind": "image",
+  "label": "Canyon — sketch island"
+ },
+ "PROP_FLOWERS": {
+  "src": "assets/images/prop_flowers-transparent.webp",
+  "kind": "image",
+  "label": "Rumpun bunga"
+ },
+ "ISLAND_HARBOR_SKETCH": {
+  "src": "assets/images/island_harbor_sketch-transparent.webp",
+  "kind": "image",
+  "label": "Harbor — sketch island"
+ },
+ "BG_HARBOR": {
+  "src": "assets/images/bg_harbor.webp",
+  "kind": "image",
+  "label": "Paper Harbor — horizon"
+ },
+ "PROP_FURNACE": {
+  "src": "assets/images/prop_furnace-transparent.webp",
+  "kind": "image",
+  "label": "Tungku gerabah"
+ },
+ "PROP_BOOKS": {
+  "src": "assets/images/prop_books-transparent.webp",
+  "kind": "image",
+  "label": "Buku taman"
+ },
+ "PROP_SPRING": {
+  "src": "assets/images/prop_spring-transparent.webp",
+  "kind": "image",
+  "label": "Batu pegas oranye"
+ },
+ "PROP_BOAT": {
+  "src": "assets/images/prop_boat-transparent.webp",
+  "kind": "image",
+  "label": "Perahu origami"
+ },
+ "PROP_BRIDGE_SKETCH": {
+  "src": "assets/images/prop_bridge_sketch-transparent.webp",
+  "kind": "image",
+  "label": "Bridge — pencil sketch"
+ },
+ "PROP_LANTERN": {
+  "src": "assets/images/prop_lantern-transparent.webp",
+  "kind": "image",
+  "label": "Lentera kuning"
+ },
+ "ISLAND_HARBOR_COLOR": {
+  "src": "assets/images/island_harbor_color-transparent.webp",
+  "kind": "image",
+  "label": "Harbor — colored island"
+ },
+ "BG_CANYON": {
+  "src": "assets/images/bg_canyon.webp",
+  "kind": "image",
+  "label": "Kiln Canyon — distance"
+ },
+ "PROP_LILYPAD": {
+  "src": "assets/images/prop_lilypad-transparent.webp",
+  "kind": "image",
+  "label": "Teratai"
+ },
+ "UI_RED": {
+  "src": "assets/images/ui_red-transparent.webp",
+  "kind": "image",
+  "label": "Tetes merah"
+ },
+ "UI_ORANGE": {
+  "src": "assets/images/ui_orange-transparent.webp",
+  "kind": "image",
+  "label": "Tetes oranye"
+ },
+ "UI_BLACK": {
+  "src": "assets/images/ui_black-transparent.webp",
+  "kind": "image",
+  "label": "Tetes hitam"
+ },
+ "UI_BLUE": {
+  "src": "assets/images/ui_blue-transparent.webp",
+  "kind": "image",
+  "label": "Tetes biru"
+ },
+ "UI_GREEN": {
+  "src": "assets/images/ui_green-transparent.webp",
+  "kind": "image",
+  "label": "Tetes hijau"
+ },
+ "UI_BRUSH": {
+  "src": "assets/images/ui_brush-transparent.webp",
+  "kind": "image",
+  "label": "Kuas sapuan"
+ },
+ "UI_CYAN": {
+  "src": "assets/images/ui_cyan-transparent.webp",
+  "kind": "image",
+  "label": "Tetes biru muda"
+ },
+ "UI_LOCK": {
+  "src": "assets/images/ui_lock-transparent.webp",
+  "kind": "image",
+  "label": "Kunci palet"
+ },
+ "UI_BROWN": {
+  "src": "assets/images/ui_brown-transparent.webp",
+  "kind": "image",
+  "label": "Tetes coklat"
+ },
+ "UI_STAR_EMPTY": {
+  "src": "assets/images/ui_star_empty-transparent.webp",
+  "kind": "image",
+  "label": "Bintang sketsa"
+ },
+ "UI_MAP": {
+  "src": "assets/images/ui_map-transparent.webp",
+  "kind": "image",
+  "label": "Peta lipat"
+ },
+ "UI_STAR": {
+  "src": "assets/images/ui_star-transparent.webp",
+  "kind": "image",
+  "label": "Bintang emas"
+ },
+ "UI_HEART": {
+  "src": "assets/images/ui_heart-transparent.webp",
+  "kind": "image",
+  "label": "Hati penuh"
+ },
+ "UI_WHITE": {
+  "src": "assets/images/ui_white-transparent.webp",
+  "kind": "image",
+  "label": "Tetes putih"
+ },
+ "UI_PORTRAIT": {
+  "src": "assets/images/ui_portrait-transparent.webp",
+  "kind": "image",
+  "label": "Potret Bristle"
+ },
+ "UI_CLEAR": {
+  "src": "assets/images/ui_clear-transparent.webp",
+  "kind": "image",
+  "label": "Tetes bening"
+ },
+ "UI_BUCKET": {
+  "src": "assets/images/ui_bucket-transparent.webp",
+  "kind": "image",
+  "label": "Ember palet"
+ },
+ "UI_YELLOW": {
+  "src": "assets/images/ui_yellow-transparent.webp",
+  "kind": "image",
+  "label": "Tetes kuning"
+ },
+ "UI_RECIPE": {
+  "src": "assets/images/ui_recipe-transparent.webp",
+  "kind": "image",
+  "label": "Buku resep"
+ },
+ "UI_COIN": {
+  "src": "assets/images/ui_coin-transparent.webp",
+  "kind": "image",
+  "label": "Koin warna"
+ },
+ "UI_HEART_EMPTY": {
+  "src": "assets/images/ui_heart_empty-transparent.webp",
+  "kind": "image",
+  "label": "Hati kosong"
+ },
+ "UI_PINK": {
+  "src": "assets/images/ui_pink-transparent.webp",
+  "kind": "image",
+  "label": "Tetes merah muda"
+ },
+ "UI_PURPLE": {
+  "src": "assets/images/ui_purple-transparent.webp",
+  "kind": "image",
+  "label": "Tetes ungu"
+ },
+ "UI_SKIN": {
+  "src": "assets/images/ui_skin-transparent.webp",
+  "kind": "image",
+  "label": "Palet kostum"
+ },
+ "NPC_FIREFLY": {
+  "src": "assets/images/npc_firefly-transparent.webp",
+  "kind": "image",
+  "label": "Kunang Kertas"
+ },
+ "NPC_OCTOPUS": {
+  "src": "assets/images/npc_octopus-transparent.webp",
+  "kind": "image",
+  "label": "Gurita Tinta"
+ },
+ "NPC_GUARD": {
+  "src": "assets/images/npc_guard-transparent.webp",
+  "kind": "image",
+  "label": "Potret Penjaga"
+ },
+ "NPC_MURK": {
+  "src": "assets/images/npc_murk-transparent.webp",
+  "kind": "image",
+  "label": "Murk"
+ },
+ "NPC_SMUDGE": {
+  "src": "assets/images/npc_smudge-transparent.webp",
+  "kind": "image",
+  "label": "Smudge"
+ },
+ "NPC_RINSE": {
+  "src": "assets/images/npc_rinse-transparent.webp",
+  "kind": "image",
+  "label": "Arus Bilas"
+ },
+ "NPC_ROLLER": {
+  "src": "assets/images/npc_roller-transparent.webp",
+  "kind": "image",
+  "label": "Rol Liar"
+ },
+ "SKIN_BATIK": {
+  "src": "assets/images/skin_batik-transparent.webp",
+  "kind": "image",
+  "label": "Batik Brush"
+ },
+ "SKIN_LIDI": {
+  "src": "assets/images/skin_lidi-transparent.webp",
+  "kind": "image",
+  "label": "Sapu Lidi"
+ },
+ "SKIN_SAKURA": {
+  "src": "assets/images/skin_sakura-transparent.webp",
+  "kind": "image",
+  "label": "Sakura Brush"
+ },
+ "SKIN_GALAXY": {
+  "src": "assets/images/skin_galaxy-transparent.webp",
+  "kind": "image",
+  "label": "Galaxy Brush"
+ },
+ "SKIN_TOOTHBRUSH": {
+  "src": "assets/images/skin_toothbrush-transparent.webp",
+  "kind": "image",
+  "label": "Toothbrush"
+ },
+ "SKIN_INK": {
+  "src": "assets/images/skin_ink-transparent.webp",
+  "kind": "image",
+  "label": "Ink Brush"
+ },
+ "SKIN_LAVA": {
+  "src": "assets/images/skin_lava-transparent.webp",
+  "kind": "image",
+  "label": "Lava Brush"
+ },
+ "NPC_PENGUIN": {
+  "src": "assets/images/npc_penguin-transparent.webp",
+  "kind": "image",
+  "label": "Penguin Origami"
+ },
+ "NPC_BAT": {
+  "src": "assets/images/npc_bat-transparent.webp",
+  "kind": "image",
+  "label": "Kelelawar Arang"
+ },
+ "SKIN_PAPER": {
+  "src": "assets/images/skin_paper-transparent.webp",
+  "kind": "image",
+  "label": "Paper Brush"
+ },
+ "SKIN_ROLLER": {
+  "src": "assets/images/skin_roller-transparent.webp",
+  "kind": "image",
+  "label": "Roller Brush"
+ },
+ "SKIN_SKETCH": {
+  "src": "assets/images/skin_sketch-transparent.webp",
+  "kind": "image",
+  "label": "Sketch Brush"
+ },
+ "NPC_GULL": {
+  "src": "assets/images/npc_gull-transparent.webp",
+  "kind": "image",
+  "label": "Camar Kliping"
+ },
+ "SKIN_FOREST": {
+  "src": "assets/images/skin_forest-transparent.webp",
+  "kind": "image",
+  "label": "Forest Brush"
+ },
+ "SKIN_FROST": {
+  "src": "assets/images/skin_frost-transparent.webp",
+  "kind": "image",
+  "label": "Frost Brush"
+ },
+ "SKIN_ROYAL": {
+  "src": "assets/images/skin_royal-transparent.webp",
+  "kind": "image",
+  "label": "Royal Brush"
+ },
+ "ISLAND_GALLERY_SKETCH": {
+  "src": "assets/images/island_gallery_sketch-transparent.webp",
+  "kind": "image",
+  "label": "Gallery — sketch island"
+ },
+ "ISLAND_CASTLE_COLOR": {
+  "src": "assets/images/island_castle_color-transparent.webp",
+  "kind": "image",
+  "label": "Castle — colored island"
+ },
+ "BG_MEADOW": {
+  "src": "assets/images/bg_meadow.webp",
+  "kind": "image",
+  "label": "Blank Meadow — horizon"
+ },
+ "BG_RINSE": {
+  "src": "assets/images/bg_rinse.webp",
+  "kind": "image",
+  "label": "Rinse Falls — distance"
+ },
+ "ISLAND_RINSE_SKETCH": {
+  "src": "assets/images/island_rinse_sketch-transparent.webp",
+  "kind": "image",
+  "label": "Rinse — sketch island"
+ },
+ "ISLAND_FROST_SKETCH": {
+  "src": "assets/images/island_frost_sketch-transparent.webp",
+  "kind": "image",
+  "label": "Frost — sketch island"
+ },
+ "BG_GALLERY": {
+  "src": "assets/images/bg_gallery.webp",
+  "kind": "image",
+  "label": "Tilted Gallery — distance"
+ },
+ "ISLAND_CASTLE_SKETCH": {
+  "src": "assets/images/island_castle_sketch-transparent.webp",
+  "kind": "image",
+  "label": "Castle — sketch island"
+ },
+ "ISLAND_PRINT_SKETCH": {
+  "src": "assets/images/island_print_sketch-transparent.webp",
+  "kind": "image",
+  "label": "Print — sketch island"
+ },
+ "ISLAND_GALLERY_COLOR": {
+  "src": "assets/images/island_gallery_color-transparent.webp",
+  "kind": "image",
+  "label": "Gallery — colored island"
+ },
+ "BG_CASTLE": {
+  "src": "assets/images/bg_castle.webp",
+  "kind": "image",
+  "label": "Faded Castle — horizon"
+ },
+ "BG_INK": {
+  "src": "assets/images/bg_ink.webp",
+  "kind": "image",
+  "label": "Ink Night — horizon"
+ },
+ "ISLAND_MEADOW_SKETCH": {
+  "src": "assets/images/island_meadow_sketch-transparent.webp",
+  "kind": "image",
+  "label": "Meadow — sketch island"
+ },
+ "ISLAND_FROST_COLOR": {
+  "src": "assets/images/island_frost_color-transparent.webp",
+  "kind": "image",
+  "label": "Frost — colored island"
+ },
+ "ISLAND_INK_COLOR": {
+  "src": "assets/images/island_ink_color-transparent.webp",
+  "kind": "image",
+  "label": "Ink — colored island"
+ },
+ "ISLAND_PRINT_COLOR": {
+  "src": "assets/images/island_print_color-transparent.webp",
+  "kind": "image",
+  "label": "Print — colored island"
+ },
+ "ISLAND_RINSE_COLOR": {
+  "src": "assets/images/island_rinse_color-transparent.webp",
+  "kind": "image",
+  "label": "Rinse — colored island"
+ },
+ "ISLAND_MEADOW_COLOR": {
+  "src": "assets/images/island_meadow_color-transparent.webp",
+  "kind": "image",
+  "label": "Meadow — colored island"
+ },
+ "BG_PRINT": {
+  "src": "assets/images/bg_print.webp",
+  "kind": "image",
+  "label": "Print Works — distance"
+ },
+ "BG_FROST": {
+  "src": "assets/images/bg_frost.webp",
+  "kind": "image",
+  "label": "Frosted Page — horizon"
+ },
+ "ISLAND_INK_SKETCH": {
+  "src": "assets/images/island_ink_sketch-transparent.webp",
+  "kind": "image",
+  "label": "Ink — sketch island"
+ },
+ "PROP_SAIL": {
+  "src": "assets/images/prop_sail-transparent.webp",
+  "kind": "image",
+  "label": "Layar origami"
+ },
+ "PROP_ROPE": {
+  "src": "assets/images/prop_rope-transparent.webp",
+  "kind": "image",
+  "label": "Gulungan tali"
+ },
+ "PROP_DOCK": {
+  "src": "assets/images/prop_dock-transparent.webp",
+  "kind": "image",
+  "label": "Dermaga kayu"
+ },
+ "PROP_LIGHTHOUSE": {
+  "src": "assets/images/prop_lighthouse-transparent.webp",
+  "kind": "image",
+  "label": "Mercusuar kertas"
+ },
+ "PROP_FROZEN_STAR": {
+  "src": "assets/images/prop_frozen_star-transparent.webp",
+  "kind": "image",
+  "label": "Bintang beku"
+ },
+ "PROP_CLAYPOT": {
+  "src": "assets/images/prop_claypot-transparent.webp",
+  "kind": "image",
+  "label": "Guci gerabah"
+ },
+ "PROP_GEAR": {
+  "src": "assets/images/prop_gear-transparent.webp",
+  "kind": "image",
+  "label": "Roda gigi kuningan"
+ },
+ "PROP_CUSHION": {
+  "src": "assets/images/prop_cushion-transparent.webp",
+  "kind": "image",
+  "label": "Bantalan merah muda"
+ },
+ "PROP_PAPERPEAK": {
+  "src": "assets/images/prop_paperpeak-transparent.webp",
+  "kind": "image",
+  "label": "Puncak kertas"
+ },
+ "PROP_FENCE": {
+  "src": "assets/images/prop_fence-transparent.webp",
+  "kind": "image",
+  "label": "Pagar padang"
+ },
+ "PROP_NEST": {
+  "src": "assets/images/prop_nest-transparent.webp",
+  "kind": "image",
+  "label": "Sarang kliping"
+ },
+ "PROP_STUMP": {
+  "src": "assets/images/prop_stump-transparent.webp",
+  "kind": "image",
+  "label": "Tunggul tua"
+ },
+ "PROP_SNOWPILE": {
+  "src": "assets/images/prop_snowpile-transparent.webp",
+  "kind": "image",
+  "label": "Gundukan salju"
+ },
+ "PROP_WAXDAM": {
+  "src": "assets/images/prop_waxdam-transparent.webp",
+  "kind": "image",
+  "label": "Bendungan lilin"
+ },
+ "PROP_CHEST_OPEN": {
+  "src": "assets/images/prop_chest_open-transparent.webp",
+  "kind": "image",
+  "label": "Peti terbuka"
+ },
+ "PROP_STAMP": {
+  "src": "assets/images/prop_stamp-transparent.webp",
+  "kind": "image",
+  "label": "Stempel raksasa"
+ },
+ "PROP_SUN": {
+  "src": "assets/images/prop_sun-transparent.webp",
+  "kind": "image",
+  "label": "Matahari padang"
+ },
+ "PROP_CRANE": {
+  "src": "assets/images/prop_crane-transparent.webp",
+  "kind": "image",
+  "label": "Derek pelabuhan"
+ },
+ "PROP_VINE_SKETCH": {
+  "src": "assets/images/prop_vine_sketch-transparent.webp",
+  "kind": "image",
+  "label": "Sulur sketsa"
+ },
+ "PROP_CONVEYOR": {
+  "src": "assets/images/prop_conveyor-transparent.webp",
+  "kind": "image",
+  "label": "Ban berjalan"
+ },
+ "PROP_ICE": {
+  "src": "assets/images/prop_ice-transparent.webp",
+  "kind": "image",
+  "label": "Balok es"
+ },
+ "PROP_CRATE": {
+  "src": "assets/images/prop_crate-transparent.webp",
+  "kind": "image",
+  "label": "Peti pemberat"
+ },
+ "PROP_INKWELL": {
+  "src": "assets/images/prop_inkwell-transparent.webp",
+  "kind": "image",
+  "label": "Botol tinta"
+ },
+ "PROP_FLOORHOLE": {
+  "src": "assets/images/prop_floorhole-transparent.webp",
+  "kind": "image",
+  "label": "Lubang lantai tinta"
+ },
+ "PROP_PORTAL": {
+  "src": "assets/images/prop_portal-transparent.webp",
+  "kind": "image",
+  "label": "Gerbang tinta"
+ },
+ "PROP_SCALE": {
+  "src": "assets/images/prop_scale-transparent.webp",
+  "kind": "image",
+  "label": "Timbangan pintu"
+ },
+ "PROP_FRAME": {
+  "src": "assets/images/prop_frame-transparent.webp",
+  "kind": "image",
+  "label": "Bingkai pintu"
+ },
+ "PROP_WATERFALL": {
+  "src": "assets/images/prop_waterfall-transparent.webp",
+  "kind": "image",
+  "label": "Pita air terjun"
+ },
+ "PROP_PAINTING": {
+  "src": "assets/images/prop_painting-transparent.webp",
+  "kind": "image",
+  "label": "Lukisan taman"
+ },
+ "PROP_FAUCET": {
+  "src": "assets/images/prop_faucet-transparent.webp",
+  "kind": "image",
+  "label": "Keran raksasa"
+ },
+ "PROP_THRONE": {
+  "src": "assets/images/prop_throne-transparent.webp",
+  "kind": "image",
+  "label": "Takhta pudar"
+ },
+ "PROP_GLASSPLANT": {
+  "src": "assets/images/prop_glassplant-transparent.webp",
+  "kind": "image",
+  "label": "Tanaman di balik kaca"
+ },
+ "PROP_SEAL_GREEN": {
+  "src": "assets/images/prop_seal_green-transparent.webp",
+  "kind": "image",
+  "label": "Segel hijau"
+ },
+ "PROP_SEAL_ORANGE": {
+  "src": "assets/images/prop_seal_orange-transparent.webp",
+  "kind": "image",
+  "label": "Segel oranye"
+ },
+ "PROP_ROOFTOP": {
+  "src": "assets/images/prop_rooftop-transparent.webp",
+  "kind": "image",
+  "label": "Atap tinta"
+ },
+ "PROP_CAGE": {
+  "src": "assets/images/prop_cage-transparent.webp",
+  "kind": "image",
+  "label": "Sangkar tinta"
+ },
+ "PROP_RINSEWALL": {
+  "src": "assets/images/prop_rinsewall-transparent.webp",
+  "kind": "image",
+  "label": "Dinding bilas"
+ },
+ "PROP_MOON": {
+  "src": "assets/images/prop_moon-transparent.webp",
+  "kind": "image",
+  "label": "Bulan kuning"
+ },
+ "PROP_WELL": {
+  "src": "assets/images/prop_well-transparent.webp",
+  "kind": "image",
+  "label": "Sumur warna"
+ },
+ "PROP_STATUE": {
+  "src": "assets/images/prop_statue-transparent.webp",
+  "kind": "image",
+  "label": "Patung kuas"
+ },
+ "PROP_LIFT": {
+  "src": "assets/images/prop_lift-transparent.webp",
+  "kind": "image",
+  "label": "Lift tua"
+ },
+ "PROP_SEAL_PURPLE": {
+  "src": "assets/images/prop_seal_purple-transparent.webp",
+  "kind": "image",
+  "label": "Segel ungu"
+ },
+ "PROP_MIRROR": {
+  "src": "assets/images/prop_mirror-transparent.webp",
+  "kind": "image",
+  "label": "Cermin galeri"
+ },
+ "PROP_WALLHOLE": {
+  "src": "assets/images/prop_wallhole-transparent.webp",
+  "kind": "image",
+  "label": "Lubang dinding tinta"
+ },
+ "DECAL_STAR_PARTICLE": {
+  "src": "assets/images/decal_star_particle-transparent.webp",
+  "kind": "image",
+  "label": "Kilau sapuan"
+ },
+ "DECAL_SAKURA": {
+  "src": "assets/images/decal_sakura-transparent.webp",
+  "kind": "image",
+  "label": "Jejak kelopak"
+ },
+ "DECAL_STROKE": {
+  "src": "assets/images/decal_stroke-transparent.webp",
+  "kind": "image",
+  "label": "Bekas kuas Classic"
+ },
+ "DECAL_FLOWER": {
+  "src": "assets/images/decal_flower-transparent.webp",
+  "kind": "image",
+  "label": "Tanda bunga"
+ },
+ "DECAL_INK": {
+  "src": "assets/images/decal_ink-transparent.webp",
+  "kind": "image",
+  "label": "Jejak kaligrafi"
+ },
+ "DECAL_FOREST": {
+  "src": "assets/images/decal_forest-transparent.webp",
+  "kind": "image",
+  "label": "Jejak daun"
+ },
+ "DECAL_GALAXY": {
+  "src": "assets/images/decal_galaxy-transparent.webp",
+  "kind": "image",
+  "label": "Jejak galaksi"
+ },
+ "DECAL_LAVA": {
+  "src": "assets/images/decal_lava-transparent.webp",
+  "kind": "image",
+  "label": "Jejak retakan lava"
+ },
+ "DECAL_FOAM": {
+  "src": "assets/images/decal_foam-transparent.webp",
+  "kind": "image",
+  "label": "Busa sikat"
+ },
+ "DECAL_FROST": {
+  "src": "assets/images/decal_frost-transparent.webp",
+  "kind": "image",
+  "label": "Jejak kristal"
+ },
+ "DECAL_PAPER": {
+  "src": "assets/images/decal_paper-transparent.webp",
+  "kind": "image",
+  "label": "Jejak lipatan"
+ },
+ "DECAL_BATIK": {
+  "src": "assets/images/decal_batik-transparent.webp",
+  "kind": "image",
+  "label": "Jejak kawung"
+ },
+ "ANIM_BAT": {
+  "src": "assets/images/anim_bat-transparent.webp",
+  "kind": "image",
+  "label": "Kelelawar Arang — flap · 10 frames"
+ },
+ "ANIM_MURK": {
+  "src": "assets/images/anim_murk-transparent.webp",
+  "kind": "image",
+  "label": "Murk — breathe · 10 frames"
+ },
+ "ANIM_RINSE": {
+  "src": "assets/images/anim_rinse-transparent.webp",
+  "kind": "image",
+  "label": "Arus Bilas — surge · 10 frames"
+ },
+ "ANIM_PENGUIN": {
+  "src": "assets/images/anim_penguin-transparent.webp",
+  "kind": "image",
+  "label": "Penguin Origami — slide · 10 frames"
+ },
+ "ANIM_GULL": {
+  "src": "assets/images/anim_gull-transparent.webp",
+  "kind": "image",
+  "label": "Camar Kliping — fly · 10 frames"
+ },
+ "ANIM_SMUDGE": {
+  "src": "assets/images/anim_smudge-transparent.webp",
+  "kind": "image",
+  "label": "Smudge — crawl · 10 frames"
+ },
+ "ANIM_FIREFLY": {
+  "src": "assets/images/anim_firefly-transparent.webp",
+  "kind": "image",
+  "label": "Kunang Kertas — fly · 10 frames"
+ },
+ "ANIM_ROLLER": {
+  "src": "assets/images/anim_roller-transparent.webp",
+  "kind": "image",
+  "label": "Rol Liar — roll · 10 frames"
+ },
+ "ANIM_OCTOPUS": {
+  "src": "assets/images/anim_octopus-transparent.webp",
+  "kind": "image",
+  "label": "Gurita Tinta — crawl · 10 frames"
+ },
+ "ANIM_GUARD": {
+  "src": "assets/images/anim_guard-transparent.webp",
+  "kind": "image",
+  "label": "Potret Penjaga — sneak · 10 frames"
+ },
+ "FX_CONFETTI": {
+  "src": "assets/images/fx_confetti-transparent.webp",
+  "kind": "image",
+  "label": "Perayaan warna · 10 frames"
+ },
+ "FX_ERASE": {
+  "src": "assets/images/fx_erase-transparent.webp",
+  "kind": "image",
+  "label": "Sapuan terhapus · 10 frames"
+ },
+ "FX_WATER": {
+  "src": "assets/images/fx_water-transparent.webp",
+  "kind": "image",
+  "label": "Riak biru · 10 frames"
+ },
+ "FX_RINSE": {
+  "src": "assets/images/fx_rinse-transparent.webp",
+  "kind": "image",
+  "label": "Sapuan bening · 10 frames"
+ },
+ "FX_LEVITATE": {
+  "src": "assets/images/fx_levitate-transparent.webp",
+  "kind": "image",
+  "label": "Ungu melayang · 10 frames"
+ },
+ "FX_BOUNCE": {
+  "src": "assets/images/fx_bounce-transparent.webp",
+  "kind": "image",
+  "label": "Pantulan oranye · 10 frames"
+ },
+ "FX_UNDO": {
+  "src": "assets/images/fx_undo-transparent.webp",
+  "kind": "image",
+  "label": "Tarik warna · 10 frames"
+ },
+ "FX_FREEZE": {
+  "src": "assets/images/fx_freeze-transparent.webp",
+  "kind": "image",
+  "label": "Kristal membeku · 10 frames"
+ },
+ "FX_HIT": {
+  "src": "assets/images/fx_hit-transparent.webp",
+  "kind": "image",
+  "label": "Benturan kuas · 10 frames"
+ },
+ "FX_PAINT": {
+  "src": "assets/images/fx_paint-transparent.webp",
+  "kind": "image",
+  "label": "Sapuan warna · 10 frames"
+ },
+ "FX_LIGHT": {
+  "src": "assets/images/fx_light-transparent.webp",
+  "kind": "image",
+  "label": "Cahaya kuning · 10 frames"
+ },
+ "FX_BUCKET_MIX": {
+  "src": "assets/images/fx_bucket_mix-transparent.webp",
+  "kind": "image",
+  "label": "Campuran ember · 10 frames"
+ },
+ "FX_LAND": {
+  "src": "assets/images/fx_land-transparent.webp",
+  "kind": "image",
+  "label": "Debu pendaratan · 10 frames"
+ },
+ "FX_PORTAL": {
+  "src": "assets/images/fx_portal-transparent.webp",
+  "kind": "image",
+  "label": "Portal tinta · 10 frames"
+ },
+ "FX_FIRE": {
+  "src": "assets/images/fx_fire-transparent.webp",
+  "kind": "image",
+  "label": "Api merah · 10 frames"
+ },
+ "FX_COLLECT": {
+  "src": "assets/images/fx_collect-transparent.webp",
+  "kind": "image",
+  "label": "Bintang didapat · 10 frames"
+ },
+ "FX_GROW": {
+  "src": "assets/images/fx_grow-transparent.webp",
+  "kind": "image",
+  "label": "Daun tumbuh · 10 frames"
+ },
+ "FX_CHEST": {
+  "src": "assets/images/fx_chest-transparent.webp",
+  "kind": "image",
+  "label": "Peti bersinar · 10 frames"
+ },
+ "FX_SOFTEN": {
+  "src": "assets/images/fx_soften-transparent.webp",
+  "kind": "image",
+  "label": "Bantalan empuk · 10 frames"
+ },
+ "FX_SEAL": {
+  "src": "assets/images/fx_seal-transparent.webp",
+  "kind": "image",
+  "label": "Segel retak · 10 frames"
+ }
+}
