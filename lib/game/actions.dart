@@ -186,6 +186,7 @@ class GameActions {
     final found = mixes[s.bucket.mask];
     if (found != null && s.discoveries.add(s.bucket.mask)) {
       effect('FX_BUCKET_MIX', _p.x, _p.y, .9);
+      host.play('mix');
       s.fx.ring(_spot(_p.x, _p.y), colorOf(s.bucket.mask).color, radius: 95);
       toast(found);
     }
@@ -282,7 +283,7 @@ class GameActions {
       _p.facing = f.x >= _p.x ? 1 : -1;
       animate('attack', .6);
       effect('FX_HIT', f.x, f.y);
-      host.play('paint');
+      host.play('hit');
       host.vibrate([18]);
       return true;
     }
@@ -377,13 +378,17 @@ class GameActions {
         if (g.seal && !m.cracked && satisfies(m.mask, m.required)) {
           m.cracked = true;
           effect('FX_SEAL', m.x, m.y, 1.3);
+          host.play('seal');
           toast('Segel retak · warnanya boleh ditarik lagi');
         }
       }
       if (before[g]! || !w.done(g)) continue;
       final at = g.x == 0 && g.y == 0 ? w.marksOf(g).last : null;
       final fx = effectOf(g.color);
-      if (!g.seal) effect(fx, at?.x ?? g.x, at?.y ?? g.y, 1.2);
+      if (!g.seal) {
+        effect(fx, at?.x ?? g.x, at?.y ?? g.y, 1.2);
+        host.play('restore');
+      }
       if (g.role == Role.goal && w.allDone(Role.goal)) animate('skill', .8);
       final cheer = switch (g.role) {
         Role.cross => switch (g.kind) {
@@ -441,7 +446,7 @@ class GameActions {
       ..mask = 0
       ..charges = 0;
     animate('spill', .6);
-    host.play('pour');
+    host.play('spill');
     toast('Ember dikosongkan');
   }
 
@@ -463,7 +468,7 @@ class GameActions {
       s.inside = null;
       animate('exit', .6);
       effect('FX_PORTAL', _p.x, _p.y, .9);
-      host.play('jump');
+      host.play('portal');
       return;
     }
     if (enter != null) {
@@ -471,7 +476,7 @@ class GameActions {
       s.selected = null;
       animate('enter', .6);
       effect('FX_PORTAL', _p.x, _p.y, .9);
-      host.play('jump');
+      host.play('portal');
       return;
     }
     if (_p.x > w.chest.dx - 2.3 &&
@@ -503,7 +508,7 @@ class GameActions {
       m.pulse = .5;
       effect('FX_ERASE', m.x, m.y);
     });
-    host.play('undo');
+    host.play('erase');
     toast(message);
   }
 
@@ -518,7 +523,7 @@ class GameActions {
     s.input.destination = null;
     s.world.checkpoint = to;
     animate('land', .3);
-    host.play('jump');
+    host.play('portal');
     host.vibrate([15]);
   }
 
@@ -532,7 +537,7 @@ class GameActions {
       ..danger = 1
       ..light(const Color(0xffff3b4e), .45);
     effect('FX_HIT', _p.x, _p.y);
-    host.play('deny');
+    host.play(s.hearts <= 0 ? 'lose' : 'hurt');
     host.vibrate([25, 40, 25]);
     if (s.hearts <= 0) {
       s.lost = true;
@@ -556,7 +561,7 @@ class GameActions {
     if (s.secretTaken) return;
     s.secretTaken = true;
     effect('FX_COLLECT', s.world.secret.dx, s.world.secret.dy, 1.4);
-    host.play('collect');
+    host.play('star');
     host.vibrate([25]);
     s.fx
       ..celebrate(worldPoint(s.world.secret.dx, s.world.secret.dy))

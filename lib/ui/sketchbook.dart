@@ -71,7 +71,7 @@ class _SketchbookState extends State<Sketchbook> {
 
   void _select(int area) {
     if (_judged != null) return;
-    game.play('tick');
+    game.play('tap');
     setState(() => page.selected = area);
   }
 
@@ -510,7 +510,7 @@ class _SketchbookState extends State<Sketchbook> {
       label: text,
       quick: true,
       onTap: () {
-        game.play('tick');
+        game.play('tap');
         setState(change);
       },
       child: Glass(

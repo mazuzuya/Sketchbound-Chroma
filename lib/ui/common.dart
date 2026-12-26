@@ -196,6 +196,9 @@ class ArtImage extends StatelessWidget {
   );
 }
 
+/// Runs a button's action; the game page adds the click sound here.
+void Function(VoidCallback action) onPress = (action) => action();
+
 /// A pressable area that gives way a little while held. In the HUD ([quick]) a
 /// press counts even if the thumb rolls a little; panels keep scroll-friendly
 /// taps.
@@ -219,6 +222,7 @@ class Press extends StatefulWidget {
 class _PressState extends State<Press> {
   bool _down = false;
   void _set(bool v) => _down == v ? null : setState(() => _down = v);
+  void _tap() => onPress(widget.onTap);
 
   @override
   Widget build(BuildContext context) {
@@ -231,7 +235,7 @@ class _PressState extends State<Press> {
     return Semantics(
       button: true,
       label: widget.label,
-      onTap: widget.onTap,
+      onTap: _tap,
       excludeSemantics: true,
       child: widget.quick
           ? Listener(
@@ -243,7 +247,7 @@ class _PressState extends State<Press> {
                 if ((context.size! + const Offset(12, 12)).contains(e.localPosition) &&
                     e.localPosition.dx > -12 &&
                     e.localPosition.dy > -12) {
-                  widget.onTap();
+                  _tap();
                 }
               },
               child: child,
@@ -253,7 +257,7 @@ class _PressState extends State<Press> {
               onTapDown: (_) => _set(true),
               onTapCancel: () => _set(false),
               onTapUp: (_) => _set(false),
-              onTap: widget.onTap,
+              onTap: _tap,
               child: child,
             ),
     );

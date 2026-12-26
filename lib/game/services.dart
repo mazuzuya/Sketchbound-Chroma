@@ -14,10 +14,26 @@ typedef SavedGame = ({Progress progress, bool muted});
 class GameServices {
   static const _device = MethodChannel('bristle/device');
   static const _saveKey = 'bristle.save.v1';
-  static const _sounds = ['win', 'paint', 'undo', 'deny', 'jump', 'collect', 'tap'];
+
+  /// One file per sound: assets/audio/`name`.mp3.
+  static const sounds = [
+    'tap', 'deny', 'buy', //
+    'pour', 'mix', 'spill', 'paint', 'undo', 'erase', 'seal', 'restore',
+    'step', 'jump', 'land', 'fall', 'portal',
+    'collect', 'star', 'hit', 'hurt', 'steal', 'alert',
+    'win', 'lose',
+  ];
+
+  /// Music in assets/audio/bgm1.mp3 … bgm4.mp3.
+  static const trackCount = 4;
 
   final Map<String, List<AudioPlayer>> _players = {};
   final Map<String, int> _next = {};
+
+  AudioPlayer? _bgm;
+  int? _wanted, _loaded;
+  bool _hidden = false;
+  Future<void> _musicQueue = Future.value();
 
   Future<void> initSound(double volume) async {
     try {
@@ -25,25 +41,70 @@ class GameServices {
       await AudioPlayer.global.setAudioContext(
         AudioContextConfig(focus: AudioContextConfigFocus.mixWithOthers).build(),
       );
-      for (final name in _sounds) {
+      final bgm = AudioPlayer();
+      await bgm.setReleaseMode(ReleaseMode.loop);
+      // Quieter than the effects, so they stay readable over it.
+      await bgm.setVolume(volume * .6);
+      _bgm = bgm;
+      _syncMusic();
+    } catch (e) {
+      debugPrint('Musik tidak tersedia: $e');
+    }
+    for (final name in sounds) {
+      // One broken file only silences itself.
+      try {
         final voices = <AudioPlayer>[];
         for (var i = 0; i < 2; i++) {
           final p = AudioPlayer();
           await p.setPlayerMode(PlayerMode.lowLatency);
           await p.setReleaseMode(ReleaseMode.stop);
           await p.setVolume(volume);
-          await p.setSource(AssetSource('audio/$name.wav'));
+          await p.setSource(AssetSource('audio/$name.mp3'));
           voices.add(p);
         }
         _players[name] = voices;
+      } catch (e) {
+        debugPrint('Suara $name tidak tersedia: $e');
       }
-    } catch (e) {
-      debugPrint('Suara tidak tersedia: $e');
     }
   }
 
+  /// Plays music [track] (1 … [trackCount]) in a loop; null pauses it.
+  void music(int? track) {
+    _wanted = track;
+    _syncMusic();
+  }
+
+  /// Holds the music while the app is in the background.
+  set hidden(bool value) {
+    _hidden = value;
+    _syncMusic();
+  }
+
+  /// One change at a time, always towards the latest wish.
+  void _syncMusic() {
+    final bgm = _bgm;
+    if (bgm == null) return;
+    _musicQueue = _musicQueue.then((_) async {
+      try {
+        final track = _wanted;
+        if (track == null || _hidden) {
+          await bgm.pause();
+        } else if (track == _loaded) {
+          await bgm.resume();
+        } else {
+          await bgm.stop();
+          await bgm.play(AssetSource('audio/bgm$track.mp3'));
+          _loaded = track;
+        }
+      } catch (e) {
+        debugPrint('Musik gagal: $e');
+      }
+    });
+  }
+
   Future<void> play(String kind) async {
-    final name = _sounds.contains(kind) ? kind : 'tap';
+    final name = sounds.contains(kind) ? kind : 'tap';
     final voices = _players[name];
     if (voices == null) return;
     final i = _next[name] ?? 0;

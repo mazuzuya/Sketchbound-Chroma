@@ -44,6 +44,7 @@ class _GamePageState extends State<GamePage>
     super.initState();
     WidgetsBinding.instance.addObserver(this);
     HardwareKeyboard.instance.addHandler(_onKey);
+    onPress = game.press;
     _ticker.start();
   }
 
@@ -58,6 +59,7 @@ class _GamePageState extends State<GamePage>
 
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
+    game.services.hidden = state != AppLifecycleState.resumed;
     if (state != AppLifecycleState.resumed) {
       game.state.input.clear();
     } else {

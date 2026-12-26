@@ -96,12 +96,29 @@ class Game extends ChangeNotifier implements GameHost {
     help = null;
     atTitle = false;
     mapPage = at ~/ 5;
+    _shuffleMusic();
     // A new area introduces its resident and its rule once.
     screen = level.opensArea && !progress.stars.containsKey(level.id) && _introduced.add(level.id)
         ? GameScreen.intro
         : null;
     preload();
   }
+
+  // --- Music ---
+
+  int _track = 0;
+  final _random = math.Random();
+
+  /// Every stage entry draws a track other than the one just heard.
+  void _shuffleMusic() {
+    var next = 1 + _random.nextInt(GameServices.trackCount - 1);
+    if (next >= _track && _track != 0) next++;
+    _track = next;
+    _syncMusic();
+  }
+
+  /// Music belongs to the stages, not to the title screen.
+  void _syncMusic() => services.music(muted || atTitle ? null : _track);
 
   void restart() => loadLevel(state.levelIndex);
   void nextLevel() => loadLevel(state.levelIndex + 1);
@@ -223,9 +240,7 @@ class Game extends ChangeNotifier implements GameHost {
       }
       progress.coins -= value.price;
       progress.bought.add(value.id);
-      play('win');
-    } else {
-      play('tap');
+      play('buy');
     }
     progress.skin = value.id;
     save();
@@ -352,7 +367,7 @@ class Game extends ChangeNotifier implements GameHost {
     if (state.inside != null) {
       if (d(near) < 60 * view.scale) {
         state.selected = near.id;
-        play('tick');
+        play('tap');
       }
       return;
     }
@@ -381,7 +396,7 @@ class Game extends ChangeNotifier implements GameHost {
     if (d(near) < 30) {
       state.selected = near.id;
       actions.approach(near);
-      play('tick');
+      play('tap');
     } else {
       state.input.destination = view.unproject(at);
     }
@@ -392,6 +407,7 @@ class Game extends ChangeNotifier implements GameHost {
     if (value == GameScreen.title) atTitle = true;
     screen = value ?? (atTitle ? GameScreen.title : null);
     state.input.clear();
+    _syncMusic();
     if (value == GameScreen.gallery) {
       _loadGalleryPage();
     } else {
@@ -404,6 +420,7 @@ class Game extends ChangeNotifier implements GameHost {
 
   void toggleSound() {
     muted = !muted;
+    _syncMusic();
     save();
   }
 
@@ -411,7 +428,17 @@ class Game extends ChangeNotifier implements GameHost {
 
   @override
   void play(String sound) {
+    _sounded++;
     if (!muted) services.play(sound);
+  }
+
+  int _sounded = 0;
+
+  /// A button press clicks, unless what it does has a sound of its own.
+  void press(VoidCallback action) {
+    final before = _sounded;
+    action();
+    if (before == _sounded) play('tap');
   }
 
   @override

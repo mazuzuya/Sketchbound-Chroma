@@ -143,6 +143,10 @@ void updateWorld(Attempt s, double dt, GameActions actions) {
     if (p.z <= 0 && (s.time * 9).floor() != ((s.time - dt) * 9).floor()) {
       s.fx.dust(worldPoint(p.x, p.y));
     }
+    // Footfalls are slower than the dust they raise.
+    if (p.z <= 0 && (s.time * 3.5).floor() != ((s.time - dt) * 3.5).floor()) {
+      actions.host.play('step');
+    }
     s.engaged = true;
   }
 
@@ -160,6 +164,7 @@ void updateWorld(Attempt s, double dt, GameActions actions) {
       p.vz = 0;
       actions.animate('land', .22);
       actions.effect('FX_LAND', p.x, p.y, .65);
+      actions.host.play('land');
     }
   } else if (p.lock == 0) {
     s.idleTime = moving ? 0 : s.idleTime + dt;
@@ -178,6 +183,7 @@ void updateWorld(Attempt s, double dt, GameActions actions) {
     p.falling = true;
     final wet = const {'canal', 'ice'}.contains(w.level.crossing?.kind);
     actions.animate(wet ? 'swim' : 'fall', .6);
+    actions.host.play('fall');
     actions.toast('Sketsa belum bisa dipijak');
     return;
   }
@@ -279,12 +285,13 @@ void _updateFoe(Attempt s, Foe f, double dt, GameActions actions) {
           f.carrying = 0;
           actions.effect(effectOf(mark.required), mark.x, mark.y, 1.2);
           actions.toast('Camar menaruh warnanya di layar');
+          actions.host.play('paint');
         }
       } else if (s.crossed && s.bucket.charges > 0 && s.bucket.mask == mark.required) {
         if (_step(f, p.x, p.y, 1.1, dt) < .3) {
           f.carrying = takeStroke(s.bucket);
           s.bucketPulse = .4;
-          actions.host.play('undo');
+          actions.host.play('steal');
           actions.toast('Camar mencuri satu sapuan!');
         }
       } else {
@@ -337,6 +344,7 @@ void _updateFoe(Attempt s, Foe f, double dt, GameActions actions) {
         f.x = open.first.x;
         f.y = open.first.y;
         actions.effect('FX_PORTAL', f.x, f.y);
+        actions.host.play('alert');
         s.fx
           ..announce('Gurita Tinta!', subtitle: 'Tutup lubangnya', color: const Color(0xffc59bff))
           ..danger = 1;
@@ -375,7 +383,7 @@ void _updateFoe(Attempt s, Foe f, double dt, GameActions actions) {
           ..mask = 0
           ..charges = 0;
         f.stunned = 3;
-        actions.host.play('undo');
+        actions.host.play('spill');
         actions.toast('Murk menelan isi embermu');
       }
   }
@@ -391,7 +399,7 @@ void _updateWave(Attempt s, Foe f, double dt, GameActions actions) {
         ..active = true
         ..x = -.8
         ..facing = 1;
-      actions.host.play('jump');
+      actions.host.play('alert');
       s.fx.announce(
         'Arus Bilas datang!',
         subtitle: 'Lindungi warnamu',
