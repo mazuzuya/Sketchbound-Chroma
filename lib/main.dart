@@ -17,7 +17,7 @@ class BristleApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => MaterialApp(
-    title: 'BRISTLE: The Painter Brush',
+    title: 'Sketchbound-Chroma',
     debugShowCheckedModeBanner: false,
     // The layout is sized to the frame, so system text scaling would only
     // break it.

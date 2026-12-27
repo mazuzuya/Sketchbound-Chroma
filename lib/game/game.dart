@@ -533,7 +533,7 @@ class Game extends ChangeNotifier implements GameHost {
       }
 
       line(
-        'BRISTLE: The Painter Brush',
+        'Sketchbound-Chroma',
         TextStyle(fontFamily: 'serif', fontWeight: FontWeight.bold, fontSize: w * .045),
         .62,
       );
@@ -545,7 +545,7 @@ class Game extends ChangeNotifier implements GameHost {
       final image = await recorder.endRecording().toImage(w.round(), h.round());
       final png = await image.toByteData(format: ui.ImageByteFormat.png);
       image.dispose();
-      await services.saveFile(png!.buffer.asUint8List(), 'bristle-kenangan.png', 'image/png');
+      await services.saveFile(png!.buffer.asUint8List(), 'Sketchbound-Chroma-kenangan.png', 'image/png');
     } catch (_) {
       actions.toast('Simpan gambar belum didukung di perangkat ini');
     } finally {

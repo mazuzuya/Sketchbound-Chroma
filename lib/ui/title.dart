@@ -18,22 +18,11 @@ class TitleScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final level = game.state.world.level, wide = m.size.width > m.size.height;
-    final logo = Column(
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        FittedBox(child: GoldText('BRISTLE', m.fit(54, 18, 120), lines: 1)),
-        FittedBox(
-          child: Text(
-            'THE PAINTER BRUSH',
-            style: type(
-              m.fit(12, 3.7, 24),
-              weight: FontWeight.w700,
-              height: 1.1,
-              color: cream,
-            ).copyWith(letterSpacing: m.fit(3, 1.3, 9)),
-          ),
-        ),
-      ],
+    final logo = Image.asset(
+      'assets/images/app_logo.png',
+      height: m.short ? 130 : m.fitHeight(170, 29, 320),
+      filterQuality: FilterQuality.medium,
+      semanticLabel: 'Sketchbound-Chroma',
     );
     final hero = ListenableBuilder(
       listenable: uiClock,
